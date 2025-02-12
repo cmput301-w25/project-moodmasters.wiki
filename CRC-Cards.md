@@ -7,7 +7,12 @@
 ## 2. Class: UserProfile
 | Responsibility | Collaboration |
 | ------------- | ------------ |
-| | |
+|  |  |
+
+## 3. Class: MoodHistory
+| Responsibility | Collaboration |
+| ------------- | ------------ |
+| Store list of mood events. Create new mood events. Delete mood events. | Collaborates with MoodEvent for creating mood events. |
 
 ## X. Class: Template
 | Responsibility | Collaboration |
