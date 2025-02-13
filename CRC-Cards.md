@@ -2,7 +2,7 @@
 
 | Responsibility | Collaboration |
 | ------------- | ------------ |
-| Store the event's date, time, emotional state, trigger, and the social situation where the event was experienced. |  |
+| Store the event's date, time, emotional state, trigger, and the social situation where the event was experienced. | Collaborates with MoodHistory for storage. |
 
 ## 2. Class: UserProfile
 | Responsibility | Collaboration |
