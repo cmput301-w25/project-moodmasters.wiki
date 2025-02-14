@@ -2,7 +2,7 @@
 
 | Responsibility | Collaboration |
 | ------------- | ------------ |
-| Class that will be responsible for encapsulating all the necessary information required for a mood event, this would be things like mood, location, trigger, date, time, and social situation | .Location (needed to represent where the mood event has taken place so the map can display it) |
+| Class that will be responsible for encapsulating all the necessary information required for a mood event, this would be things like mood, location, trigger, reason, date, time, and social situation | .Location (needed to represent where the mood event has taken place so the map can display it) |
 
 ## 2. Class: Participant
 | Responsibility | Collaboration |
