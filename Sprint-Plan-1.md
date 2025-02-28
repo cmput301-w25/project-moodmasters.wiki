@@ -35,3 +35,4 @@ US 01.01.01, US 01.04.01
 * Implement mood history (deadline Sunday night)
 * Implement backend classes (deadline Sunday night)
 * Address CRC card feedback (deadline Wednesday night)
+* Create UML diagram (deadline Wednesday night)
