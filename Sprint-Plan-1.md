@@ -16,6 +16,7 @@ Amal
 Robert
 * Implement mood event social situation (deadline Tuesday night)
 * Implement mood event photo (deadline Wednesday night)
+* Address UI mockup feedback (deadline Wednesday night)
 
 Vero
 * Implement UI for halfway checkpoint (deadline Sunday night) (done)
@@ -27,3 +28,4 @@ Devon
 * Implement mood event creation (deadline Sunday night)
 * Implement mood history (deadline Sunday night)
 * Implement backend classes (deadline Sunday night)
+* Address CRC card feedback (deadline Wednesday night)
