@@ -3,6 +3,7 @@ US 01.06.01, US 01.05.01
 * Implement editing mood event details (deadline Tuesday night)
 * Implement viewing mood event details (deadline Tuesday night)
 * Implement deleting a mood event (deadline Tuesday night)
+* Create UML diagram (deadline Wednesday night)
 
 Elaiza
 US 02.01.01, US 02.03.01
@@ -35,4 +36,3 @@ US 01.01.01, US 01.04.01
 * Implement mood history (deadline Sunday night)
 * Implement backend classes (deadline Sunday night)
 * Address CRC card feedback (deadline Wednesday night)
-* Create UML diagram (deadline Wednesday night)
