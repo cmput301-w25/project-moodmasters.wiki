@@ -19,6 +19,7 @@ Robert
 
 Vero
 * Implement UI for halfway checkpoint (deadline Sunday night) (done)
+* Address product backlog feedback (deadline Sunday night)
 * Implement emotional states (deadline Tuesday night)
 * Assign emoticons and colors to emotional states (deadline Wednesday night)
 
