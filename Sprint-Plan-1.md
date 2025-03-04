@@ -8,7 +8,7 @@ US 01.06.01, US 01.05.01
 Elaiza
 US 02.01.01, US 02.03.01
 * Implement firebase connectivity (deadline Sunday night) (done)
-* Implement mood event reason (deadline Wednesday night)
+* Implement mood event reason (deadline Wednesday night) (done)
 * Implement image storage size limit (deadline Wednesday night)
 
 Amal
