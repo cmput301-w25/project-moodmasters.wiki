@@ -27,8 +27,8 @@ Vero
 US 01.02.01, US 01.03.01
 * Implement UI for halfway checkpoint (deadline Sunday night) (done)
 * Address product backlog feedback (deadline Sunday night) (done)
-* Implement emotional states (deadline Tuesday night)
-* Assign emoticons and colors to emotional states (deadline Wednesday night)
+* Implement emotional states (deadline Tuesday night) (done)
+* Assign emoticons and colors to emotional states (deadline Wednesday night) (done)
 
 Devon
 US 01.01.01, US 01.04.01
