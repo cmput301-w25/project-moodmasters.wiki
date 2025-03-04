@@ -32,7 +32,7 @@ US 01.02.01, US 01.03.01
 
 Devon
 US 01.01.01, US 01.04.01
-* Implement mood event creation (deadline Sunday night)
+* Implement mood event creation (deadline Sunday night) (done)
 * Implement mood history (deadline Sunday night)
-* Implement backend classes (deadline Sunday night)
+* Implement backend classes (deadline Sunday night) (done)
 * Address CRC card feedback (deadline Wednesday night)
