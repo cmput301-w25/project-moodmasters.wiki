@@ -1,1 +1,1 @@
-[![storyboard_sequence](https://github.com/cmput301-w25/project-moodmasters/blob/main/doc/storyboard_sequence.png)](https://www.figma.com/design/2TmYafad2M5nnZhwxuUZwM/Untitled?node-id=74-103&p=f&t=HUKqtVhqlDpre0Ca-0)
+[![storyboard_sequence](https://github.com/cmput301-w25/project-moodmasters/blob/main/doc/StoryBoardSequence.png)](https://github.com/cmput301-w25/project-moodmasters/blob/main/doc/StoryBoardSequence.png)
