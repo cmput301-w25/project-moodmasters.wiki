@@ -1,0 +1,2 @@
+![UML class diagram](https://github.com/cmput301-w25/project-moodmasters/blob/main/doc/Moodmasters%20UML%20Class.drawio.png)
+https://github.com/cmput301-w25/project-moodmasters/blob/main/doc/Moodmasters%20UML%20Class.drawio.png
