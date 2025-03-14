@@ -7,3 +7,6 @@ Devon
 
 Amal
 - Implement Mood Deleting (Deadline Friday)
+
+Elaiza
+- Unit/UI testing (Deadline Friday)
