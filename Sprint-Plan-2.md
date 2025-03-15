@@ -1,5 +1,5 @@
-[Tags:
-# - this issue is a requirement for an issue that is due March 19]
+`Tags
+# - this issue is a requirement for an issue that is due March 19`
 
 Amal (US 05.02.01, US 05.01.01, US 03.02.01, US 03.03.01, US 05.02.02)
 - Implement Profile Search #
