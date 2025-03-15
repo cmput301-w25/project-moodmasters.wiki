@@ -1,6 +1,7 @@
 ```
 Tags
 # - this issue is a requirement for an issue that is due March 19
+@ - this issue depends on requirements that are due March 19
 ```
 
 Amal (US 05.02.01, US 05.01.01, US 03.02.01, US 03.03.01, US 05.02.02)
@@ -25,18 +26,18 @@ Elaiza (US 02.03.01, US 06.01.01, US 05.07.01, US 05.07.02)
 
 Robert (US 02.02.01, US 06.03.01, US 06.04.01, US 06.02.01)
 - Implement Mood Event Photo # -> deadline March 19
-- Implement Map Display from All Followed Participants
-- Implement Map Display from Filtered mood History List
-- Implement Map Display from Filtered mood Following List
+- Implement Map Display from All Followed Participants @
+- Implement Map Display from Filtered mood History List @
+- Implement Map Display from Filtered mood Following List @
 
 Devon (US 04.02.01, US 04.03.01, US 04.03.01, US 05.03.01, US 05.04.01, US 05.05.01, US 04.04.01, US 05.06.01)
 - Implement Ability to Filter Mood History List
-- Implement Mood Following List
-- Implement Mood Following List Filtering
+- Implement Mood Following List @
+- Implement Mood Following List Filtering @
 
 
 ***[Unassigned]***
-- Ensure image compression/size limit works as intended
+- Ensure image compression/size limit works as intended @
 - Implement TA feedback
 - Documentation updates (UML class & sequence)
 - Code documentation & testing
