@@ -24,4 +24,7 @@ Robert (US 02.02.01, US 06.03.01, US 06.04.01, US 06.02.01)
 - Implement Map Display from Filtered mood History List
 - Implement Map Display from Filtered mood Following List
 
-Devon (US 04.02.01
+Devon (US 04.02.01, US 04.03.01, US 04.03.01, US 05.03.01, US 05.04.01, US 05.05.01, US 04.04.01, US 05.06.01)
+- Implement Ability to Filter Mood History List
+- Implement Mood Following List
+- Implement Mood Following List Filtering
