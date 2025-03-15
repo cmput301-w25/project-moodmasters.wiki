@@ -4,7 +4,7 @@ Tags
 ```
 
 Amal (US 05.02.01, US 05.01.01, US 03.02.01, US 03.03.01, US 05.02.02)
-- Implement Profile Search #
+- __Implement Profile Search__ #
 - Implement Following Requests #
 - Implement Following Request Viewing #
 - Implement Following Of Other Participants -> deadline March 19
