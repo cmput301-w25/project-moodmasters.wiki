@@ -1,0 +1,27 @@
+Amal (US 05.02.01, US 05.01.01, US 03.02.01, US 03.03.01, US 05.02.02)
+- Implement Profile Search
+- Implement Following Requests
+- Implement Following Request Viewing
+- Implement Following Of Other Participants
+
+Vero (US 07.01.01, US 01.07.01)
+- Part 4 UI Implementation/Updates
+- Implement Mood Event Publicity
+- Remove Trigger from Mood Event
+- Implement Map Functionality
+- Implement Database Offline Functionality
+- Update Mood Event Reason Character Limit
+
+Elaiza (US 02.03.01, US 06.01.01, US 05.07.01, US 05.07.02)
+- Implement Profile Viewing
+- Implement Ability to Attach Location to Mood Event
+- Implement Mood Event Comments
+- Implement Viewing Mood Event Comments
+
+Robert (US 02.02.01, US 06.03.01, US 06.04.01, US 06.02.01)
+- Implement Mood Event Photo
+- Implement Map Display from All Followed Participants
+- Implement Map Display from Filtered mood History List
+- Implement Map Display from Filtered mood Following List
+
+Devon (US 04.02.01
