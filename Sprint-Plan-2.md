@@ -7,12 +7,12 @@ Amal (US 05.02.01, US 05.01.01, US 03.02.01, US 03.03.01, US 05.02.02)
 - Implement Profile Search #
 - Implement Following Requests #
 - Implement Following Request Viewing #
-- Implement Following Of Other Participants -> deadline March 19
+- Implement Following Of Other Participants # -> deadline March 19
 
 Vero (US 07.01.01, US 01.07.01)
 - Part 4 UI Implementation/Updates #
 - Implement Mood Event Publicity #
-- Implement Map Functionality -> deadline March 19
+- Implement Map Functionality # -> deadline March 19
 - Remove Trigger from Mood Event
 - Implement Database Offline Functionality
 - Update Mood Event Reason Character Limit
@@ -24,7 +24,7 @@ Elaiza (US 02.03.01, US 06.01.01, US 05.07.01, US 05.07.02)
 - Implement Viewing Mood Event Comments
 
 Robert (US 02.02.01, US 06.03.01, US 06.04.01, US 06.02.01)
-- Implement Mood Event Photo -> deadline March 19
+- Implement Mood Event Photo # -> deadline March 19
 - Implement Map Display from All Followed Participants
 - Implement Map Display from Filtered mood History List
 - Implement Map Display from Filtered mood Following List
