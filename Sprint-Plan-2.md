@@ -38,4 +38,5 @@ Devon (US 04.02.01, US 04.03.01, US 04.03.01, US 05.03.01, US 05.04.01, US 05.05
 ***[Unassigned]***
 - Ensure image compression/size limit works as intended
 - Implement TA feedback
-- Documentation, testing, & updates
+- Documentation updates
+- Code documentation & testing
