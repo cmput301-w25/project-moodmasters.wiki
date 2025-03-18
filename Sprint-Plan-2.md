@@ -14,6 +14,7 @@ Vero (US 07.01.01, US 01.07.01)
 - Part 4 UI Implementation/Updates #
 - Implement Mood Event Publicity #
 - Implement Map Functionality # -> deadline March 19
+-> Possible extra: map pin colors
 - Remove Trigger from Mood Event
 - Implement Database Offline Functionality
 - Update Mood Event Reason Character Limit
