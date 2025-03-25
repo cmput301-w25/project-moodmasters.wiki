@@ -19,6 +19,7 @@ Vero (US 07.01.01, US 01.07.01)
 - Remove Trigger from Mood Event
 - Implement Database Offline Functionality
 - Update Mood Event Reason Character Limit
+- Wow factor
 
 Elaiza (US 02.03.01, US 06.01.01, US 05.07.01, US 05.07.02)
 - Implement Profile Viewing #
