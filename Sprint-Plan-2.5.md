@@ -21,12 +21,16 @@ Robert
 * Mood location + map viewing (Friday night)
 * Testing (Sunday night)
 
+`@ - This test has been implemented but should likely be updated/verified`
 _Needed Tests_
-- password ui tests
-- mood following list
-- user following
-- accepting user follow
-- mood comments
+- Add mood @
+- Delete mood @
+- Edit mood @
+- Request to follow, confirm follower, view following list @
+- Mood sorting @
+- Profile creation, unique username, password @
+- User search, profile viewing @
+- Mood comments & viewing
 
 
 
