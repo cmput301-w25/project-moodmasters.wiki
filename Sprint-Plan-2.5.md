@@ -32,6 +32,7 @@ _Needed Tests_
 - Profile creation, unique username, password @
 - User search, profile viewing @
 - Mood comments & viewing
-
+- Map viewing & filtering
+- Mood photo
 
 
