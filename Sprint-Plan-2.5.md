@@ -4,7 +4,7 @@ Vero
 * Testing (Sunday night)
 
 Devon
-* UML start (Friday night)
+* mood location stuff (Friday night)
 * Code refactoring/documentation (Sunday night)
 * UML finalizing (Monday night)
 
@@ -20,4 +20,13 @@ Elaiza
 Robert
 * Mood location + map viewing (Friday night)
 * Testing (Sunday night)
+
+_Needed Tests_
+- password ui tests
+- mood following list
+- user following
+- accepting user follow
+- mood comments
+
+
 
