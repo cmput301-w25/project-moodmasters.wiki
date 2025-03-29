@@ -34,5 +34,6 @@ _Needed Tests_
 - Mood comments & viewing
 - Map viewing & filtering
 - Mood photo
+- Offline sync
 
 
