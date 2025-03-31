@@ -1,2 +1,2 @@
-![UML class diagram](https://github.com/cmput301-w25/project-moodmasters/blob/main/doc/MoodmastersUMLClassDiagram.png)
-https://github.com/cmput301-w25/project-moodmasters/blob/main/doc/MoodmastersUMLClassDiagram.png
+![UML class diagram](https://github.com/cmput301-w25/project-moodmasters/blob/main/doc/MoodmastersUMLDiagram.png)
+https://github.com/cmput301-w25/project-moodmasters/blob/main/doc/MoodmastersUMLDiagram.png
